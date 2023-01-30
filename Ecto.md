@@ -192,8 +192,8 @@ end
 
 # Learning
 
-## Branch
-* ecommerce-part1-ecto-associations (Associations, Migrations, Indexes)
+## Branch (Associations, Migrations, Indexes)
+* ecommerce-part1-ecto-associations
 
 ### associations_migrations 
 
@@ -458,8 +458,8 @@ schema "carts" do
 end
 ```
 
-## Branch
-* ecommerce-part1-ecto-multi (Multi)
+## Branch (Multi)
+* ecommerce-part1-ecto-multi
 
 ```elixir
 # lib/ecommerce_course/utils.ex
@@ -603,8 +603,8 @@ defmodule EcommerceCourse.Checkout do
 end
 ```
 
-## Branch
-* ecommerce-part1-ecto-stream (Repo.stream)
+## Branch (Repo.stream)
+* ecommerce-part1-ecto-stream
 Work with streams from Repo.stream
 
 ```elixir
@@ -630,4 +630,3 @@ defp format_item(item) do
   }
 end
 ```
-
