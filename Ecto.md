@@ -1,10 +1,3 @@
-* [Begin](#Begin)
-  * [Branch](#Branch)
-  * [Tables](#Tables)
-  * [Migrations](#Migrations)
-* [Learning](#Learning)
-  * [Migrations for associations](#associations_migrations)
-
 # Begin
 
 ## Branch
