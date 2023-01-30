@@ -1,6 +1,6 @@
 # Begin
 
-## Branch
+## Branch (Migrations)
 * ecommerce-part-1-ecto-begin
 
 ### Tables
@@ -193,7 +193,7 @@ end
 # Learning
 
 ## Branch
-* ecommerce-part1-ecto-associations
+* ecommerce-part1-ecto-associations (Associations, Migrations, Indexes)
 
 ### associations_migrations 
 
@@ -459,7 +459,7 @@ end
 ```
 
 ## Branch
-* ecommerce-part1-ecto-multi
+* ecommerce-part1-ecto-multi (Multi)
 
 ```elixir
 # lib/ecommerce_course/utils.ex
@@ -604,8 +604,7 @@ end
 ```
 
 ## Branch
-* ecommerce-part1-ecto-stream
-
+* ecommerce-part1-ecto-stream (Repo.stream)
 Work with streams from Repo.stream
 
 ```elixir
